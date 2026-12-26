@@ -19,30 +19,30 @@
     "format": "prettier --write src/"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.1.12",
-    "@tanstack/vue-query": "^5.85.6",
-    "pinia": "^3.0.3",
-    "tailwindcss": "^4.1.12",
-    "vue": "^3.5.18",
-    "vue-router": "^4.5.1"
+    "@tailwindcss/vite": "^4.3.5",
+    "@tanstack/vue-query": "^5.108.9",
+    "pinia": "^4.1.1",
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
-    "@tsconfig/node22": "^22.0.2",
-    "@types/jsdom": "^21.1.7",
-    "@types/node": "^22.16.5",
-    "@vitejs/plugin-vue": "^6.0.1",
-    "@vitejs/plugin-vue-jsx": "^5.0.1",
-    "@vue/test-utils": "^2.4.6",
-    "@vue/tsconfig": "^0.7.0",
-    "cypress": "^14.5.3",
-    "jsdom": "^26.1.0",
+    "@tsconfig/node22": "^22.0.8",
+    "@types/jsdom": "^28.0.3",
+    "@types/node": "^22.20.8",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "@vitejs/plugin-vue-jsx": "^5.1.8",
+    "@vue/test-utils": "^2.6.0",
+    "@vue/tsconfig": "^0.9.1",
+    "cypress": "^15.21.2",
+    "jsdom": "^28.0.0",
     "npm-run-all2": "^8.0.4",
-    "prettier": "3.6.2",
-    "start-server-and-test": "^2.0.12",
-    "typescript": "~5.8.0",
-    "vite": "^7.0.6",
-    "vite-plugin-vue-devtools": "^8.0.0",
-    "vitest": "^3.2.4",
-    "vue-tsc": "^3.0.4"
+    "prettier": "3.10.3",
+    "start-server-and-test": "^2.1.5",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.6",
+    "vite-plugin-vue-devtools": "^8.2.1",
+    "vitest": "^4.1.12",
+    "vue-tsc": "^3.4.4"
   }
 }
